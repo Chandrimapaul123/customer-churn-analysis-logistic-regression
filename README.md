@@ -35,6 +35,8 @@ Lowering the decision threshold to `0.243` lifts churn recall from **61.95% → 
 │   ├── metrics.json
 │   ├── odds_ratios.csv
 │   └── *.png
+├── presentation/
+│   └── Customer_Churn_Analysis_Logistic_Regression.pptx
 ├── src/
 │   ├── generate_data.py
 │   └── train.py
